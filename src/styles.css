@@ -145,6 +145,27 @@ button:hover:not(:disabled) {
   display: block;
   object-fit: cover;
   aspect-ratio: 1 / 1;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.location-image {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 2 / 1;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 20px 20px 0 0;
+}
+
+.location-image:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
 }
 
 .card-body {
@@ -171,7 +192,116 @@ button:hover:not(:disabled) {
   border-radius: 100px;
 }
 
-.character-info p {
-  margin: 6px 0;
-  line-height: 1.55;
+.character-detail {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.character-main {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 40px;
+  align-items: flex-start;
+}
+
+.character-main img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 2px solid var(--border);
+}
+
+.character-info h2 {
+  margin: 0 0 16px;
+  font-size: 2rem;
+}
+
+.episodes-section h3 {
+  margin: 0 0 20px;
+  font-size: 1.5rem;
+}
+
+.episodes-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+.episode-card {
+  background: var(--surface-strong);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.episode-card h4 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.episode-link {
+  margin-top: 12px;
+}
+
+.episode-link a {
+  display: inline-block;
+  padding: 6px 12px;
+  background: var(--surface-strong);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.episode-link a:hover {
+  background: var(--accent);
+  color: #08101b;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(101, 198, 255, 0.3);
+}
+
+.episode-characters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  max-height: 144px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,0.4) transparent;
+}
+
+.episode-characters::-webkit-scrollbar {
+  height: 8px;
+}
+
+.episode-characters::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.episode-characters::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+}
+
+.episode-characters img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  flex-shrink: 0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.episode-characters img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
